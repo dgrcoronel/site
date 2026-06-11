@@ -1,0 +1,1 @@
+Please build me a Professional Website running locally. My linkedin profile is in linkedin.pdf. Make the website stunning: enterprise meets edgy. It should include about me, my career journey, links to a portfolio (for futere). Iterate to make it as slick and professional as possible and let me know only when complete. Use NextJS.
