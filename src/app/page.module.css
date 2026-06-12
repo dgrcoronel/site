@@ -10,7 +10,7 @@
   left: 0;
   right: 0;
   z-index: 100;
-  background: rgba(7, 10, 19, 0.75);
+  background: rgba(250, 250, 252, 0.8);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-color);
@@ -43,7 +43,7 @@
   height: 8px;
   background: var(--accent-cyan);
   border-radius: 50%;
-  box-shadow: 0 0 10px var(--accent-cyan);
+  box-shadow: 0 0 10px var(--accent-cyan-glow);
 }
 
 .navLinks {
@@ -73,7 +73,7 @@
   height: 2px;
   background: var(--accent-cyan);
   transition: width 0.2s ease;
-  box-shadow: 0 0 8px var(--accent-cyan);
+  box-shadow: 0 0 8px var(--accent-cyan-glow);
 }
 
 .navLink:hover::after {
@@ -94,7 +94,7 @@
 }
 
 .ctaButton:hover {
-  background: rgba(0, 240, 255, 0.1);
+  background: rgba(124, 58, 237, 0.05);
   box-shadow: 0 0 15px var(--accent-cyan-glow);
   transform: translateY(-1px);
 }
@@ -133,7 +133,7 @@
   line-height: 1.1;
   letter-spacing: -0.02em;
   margin-bottom: 1.5rem;
-  background: linear-gradient(135deg, var(--text-primary) 30%, #a5b4fc 100%);
+  background: linear-gradient(135deg, var(--text-primary) 30%, var(--accent-cyan) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -154,7 +154,7 @@
   font-family: var(--font-mono);
   font-size: 0.95rem;
   font-weight: 600;
-  color: var(--bg-primary);
+  color: #ffffff;
   background: var(--accent-cyan);
   border: 1px solid var(--accent-cyan);
   padding: 0.875rem 2rem;
@@ -166,7 +166,7 @@
 
 .primaryBtn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 240, 255, 0.5);
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.4);
 }
 
 .secondaryBtn {
@@ -174,7 +174,7 @@
   font-size: 0.95rem;
   font-weight: 600;
   color: var(--text-primary);
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(15, 23, 42, 0.02);
   border: 1px solid var(--border-color);
   padding: 0.875rem 2rem;
   border-radius: 6px;
@@ -183,20 +183,20 @@
 }
 
 .secondaryBtn:hover {
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(15, 23, 42, 0.05);
   border-color: var(--text-secondary);
   transform: translateY(-2px);
 }
 
-/* Interactive Terminal component */
+/* Interactive Terminal component (Light IDE Theme) */
 .terminal {
   width: 100%;
   font-family: var(--font-mono);
   font-size: 0.85rem;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(15, 23, 42, 0.08);
   border-radius: 8px;
-  background: #05070c;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+  background: #f8fafc;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.06);
   overflow: hidden;
   height: 380px;
   display: flex;
@@ -204,12 +204,12 @@
 }
 
 .terminalHeader {
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(15, 23, 42, 0.02);
   padding: 0.75rem 1rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.04);
 }
 
 .terminalDots {
@@ -249,14 +249,17 @@
 .terminalOutput {
   white-space: pre-wrap;
   line-height: 1.5;
+  color: var(--text-secondary);
 }
 
 .terminalCyan {
   color: var(--accent-cyan);
+  font-weight: 600;
 }
 
 .terminalEmerald {
   color: var(--accent-emerald);
+  font-weight: 600;
 }
 
 .terminalPromptLine {
@@ -264,6 +267,7 @@
   align-items: center;
   gap: 0.5rem;
   color: var(--accent-cyan);
+  font-weight: 600;
 }
 
 .terminalInput {
@@ -282,16 +286,16 @@
   gap: 0.5rem;
   margin-top: auto;
   padding: 0.75rem 1.25rem;
-  background: rgba(255, 255, 255, 0.01);
-  border-top: 1px solid rgba(255, 255, 255, 0.03);
+  background: rgba(15, 23, 42, 0.01);
+  border-top: 1px solid rgba(15, 23, 42, 0.02);
 }
 
 .suggestionBtn {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   color: var(--text-secondary);
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(15, 23, 42, 0.02);
+  border: 1px solid rgba(15, 23, 42, 0.04);
   padding: 0.25rem 0.6rem;
   border-radius: 4px;
   cursor: pointer;
@@ -300,7 +304,7 @@
 
 .suggestionBtn:hover {
   color: var(--accent-cyan);
-  background: rgba(0, 240, 255, 0.08);
+  background: rgba(124, 58, 237, 0.08);
   border-color: var(--accent-cyan);
 }
 
@@ -367,7 +371,7 @@
 }
 
 .aboutBadge {
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(15, 23, 42, 0.02);
   border: 1px solid var(--border-color);
   padding: 0.4rem 0.8rem;
   border-radius: 20px;
@@ -377,17 +381,17 @@
 
 /* Modernizer Terminal (Mainframe vs Cloud Comparison) */
 .comparisonWidget {
-  background: #060913;
+  background: #ffffff;
   border: 1px solid var(--border-color);
   border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 15px 30px rgba(15, 23, 42, 0.04);
 }
 
 .comparisonTabs {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  background: rgba(255, 255, 255, 0.02);
+  background: rgba(15, 23, 42, 0.01);
   border-bottom: 1px solid var(--border-color);
 }
 
@@ -406,8 +410,8 @@
 }
 
 .activeLegacyTab {
-  color: #10b981; /* Retro mainframe green */
-  background: rgba(16, 185, 129, 0.03);
+  color: #166534; /* Retro mainframe green text */
+  background: rgba(22, 101, 52, 0.03);
 }
 
 .activeLegacyTab::after {
@@ -417,13 +421,12 @@
   left: 0;
   right: 0;
   height: 2px;
-  background: #10b981;
-  box-shadow: 0 0 10px #10b981;
+  background: #166534;
 }
 
 .activeModernTab {
-  color: var(--accent-cyan); /* Cloud cyan */
-  background: rgba(0, 240, 255, 0.03);
+  color: var(--accent-cyan);
+  background: rgba(124, 58, 237, 0.03);
 }
 
 .activeModernTab::after {
@@ -434,7 +437,6 @@
   right: 0;
   height: 2px;
   background: var(--accent-cyan);
-  box-shadow: 0 0 10px var(--accent-cyan);
 }
 
 .comparisonBody {
@@ -447,12 +449,18 @@
 
 .legacyContent {
   font-family: var(--font-mono);
-  color: #10b981;
-  text-shadow: 0 0 2px rgba(16, 185, 129, 0.5);
+  /* Elegant sepia/retro terminal print styling */
+  background: #faf8f5;
+  border: 1px solid #e2e8f0;
+  padding: 1.25rem;
+  border-radius: 6px;
+  color: #1b4d3e;
 }
 
 .modernContent {
   color: var(--text-primary);
+  background: #ffffff;
+  padding: 0.25rem;
 }
 
 .comparisonTitle {
@@ -485,7 +493,7 @@
 .comparisonSpecs {
   margin-top: 1.5rem;
   padding-top: 1rem;
-  border-top: 1px dashed rgba(255, 255, 255, 0.1);
+  border-top: 1px dashed rgba(15, 23, 42, 0.08);
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
@@ -499,13 +507,13 @@
 }
 
 .legacyBadge {
-  background: rgba(16, 185, 129, 0.1);
-  border: 1px solid rgba(16, 185, 129, 0.3);
-  color: #10b981;
+  background: rgba(27, 77, 62, 0.08);
+  border: 1px solid rgba(27, 77, 62, 0.15);
+  color: #1b4d3e;
 }
 
 .modernBadge {
-  background: rgba(0, 240, 255, 0.1);
+  background: rgba(124, 58, 237, 0.06);
   border: 1px solid var(--border-cyan);
   color: var(--accent-cyan);
 }
@@ -587,8 +595,8 @@
 .timelinePeriod {
   font-family: var(--font-mono);
   font-size: 0.825rem;
-  color: var(--text-muted);
-  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-secondary);
+  background: rgba(15, 23, 42, 0.02);
   padding: 0.2rem 0.6rem;
   border-radius: 4px;
   border: 1px solid var(--border-color);
@@ -641,7 +649,7 @@
 .timelineTag {
   font-family: var(--font-mono);
   font-size: 0.75rem;
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(15, 23, 42, 0.02);
   border: 1px solid var(--border-color);
   color: var(--text-secondary);
   padding: 0.15rem 0.5rem;
@@ -650,7 +658,7 @@
 }
 
 .timelineItem:hover .timelineTag {
-  border-color: rgba(0, 240, 255, 0.3);
+  border-color: rgba(124, 58, 237, 0.2);
   color: var(--accent-cyan);
 }
 
@@ -668,7 +676,7 @@
   font-size: 0.875rem;
   font-weight: 600;
   color: var(--text-secondary);
-  background: rgba(255, 255, 255, 0.02);
+  background: rgba(15, 23, 42, 0.02);
   border: 1px solid var(--border-color);
   padding: 0.6rem 1.5rem;
   border-radius: 6px;
@@ -677,7 +685,7 @@
 }
 
 .skillsTabActive {
-  color: var(--bg-primary);
+  color: #ffffff;
   background: var(--accent-cyan);
   border-color: var(--accent-cyan);
   box-shadow: 0 0 15px var(--accent-cyan-glow);
@@ -712,12 +720,12 @@
 
 .skillCard:hover .skillIconWrapper {
   color: var(--accent-cyan);
-  filter: drop-shadow(0 0 8px var(--accent-cyan));
+  filter: drop-shadow(0 0 8px var(--accent-cyan-glow));
 }
 
 .skillLevelContainer {
   height: 4px;
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(15, 23, 42, 0.04);
   border-radius: 2px;
   margin-bottom: 0.75rem;
   overflow: hidden;
@@ -725,7 +733,7 @@
 
 .skillLevelBar {
   height: 100%;
-  background: linear-gradient(to right, var(--accent-cyan), var(--accent-purple));
+  background: linear-gradient(to right, var(--accent-cyan), var(--accent-emerald));
   border-radius: 2px;
 }
 
@@ -733,7 +741,7 @@
   display: flex;
   justify-content: space-between;
   font-size: 0.75rem;
-  color: var(--text-muted);
+  color: var(--text-secondary);
 }
 
 /* Future Portfolio Projects Section */
@@ -755,9 +763,9 @@
   font-family: var(--font-mono);
   font-size: 0.7rem;
   font-weight: 600;
-  color: var(--accent-purple);
-  border: 1px solid var(--accent-purple-glow);
-  background: rgba(139, 92, 246, 0.05);
+  color: var(--accent-emerald);
+  border: 1px solid var(--border-emerald);
+  background: rgba(219, 39, 119, 0.04);
   padding: 0.15rem 0.5rem;
   border-radius: 4px;
   margin-bottom: 1.25rem;
@@ -789,8 +797,8 @@
 .portfolioTechItem {
   font-family: var(--font-mono);
   font-size: 0.7rem;
-  color: var(--text-muted);
-  background: rgba(255, 255, 255, 0.02);
+  color: var(--text-secondary);
+  background: rgba(15, 23, 42, 0.02);
   padding: 0.15rem 0.4rem;
   border-radius: 4px;
 }
@@ -845,7 +853,7 @@
   width: 44px;
   height: 44px;
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(15, 23, 42, 0.02);
   border: 1px solid var(--border-color);
   display: flex;
   align-items: center;
@@ -874,6 +882,7 @@
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
+  background: #ffffff;
 }
 
 .formGroup {
@@ -889,8 +898,8 @@
 }
 
 .formInput {
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid var(--border-color);
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.1);
   border-radius: 6px;
   padding: 0.75rem 1rem;
   color: var(--text-primary);
@@ -903,7 +912,6 @@
 .formInput:focus {
   border-color: var(--accent-cyan);
   box-shadow: 0 0 10px var(--accent-cyan-glow);
-  background: rgba(255, 255, 255, 0.04);
 }
 
 .formTextarea {
@@ -915,7 +923,7 @@
   font-family: var(--font-mono);
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--bg-primary);
+  color: #ffffff;
   background: var(--accent-cyan);
   border: 1px solid var(--accent-cyan);
   padding: 0.875rem;
@@ -930,7 +938,7 @@
 }
 
 .submitBtn:hover {
-  box-shadow: 0 6px 16px rgba(0, 240, 255, 0.4);
+  box-shadow: 0 6px 16px rgba(124, 58, 237, 0.3);
   transform: translateY(-1px);
 }
 
@@ -938,7 +946,7 @@
 .footer {
   border-top: 1px solid var(--border-color);
   padding: 3rem 0;
-  background: #04060b;
+  background: #f1f3f7;
 }
 
 .footerContent {
@@ -950,7 +958,7 @@
 }
 
 .footerText {
-  color: var(--text-muted);
+  color: var(--text-secondary);
   font-size: 0.875rem;
 }
 
@@ -960,7 +968,7 @@
 }
 
 .footerSocialLink {
-  color: var(--text-muted);
+  color: var(--text-secondary);
   transition: color 0.2s ease;
 }
 
@@ -992,7 +1000,7 @@
   }
   
   .navLinks {
-    display: none; /* In a real app we'd have a mobile menu, but for layout we focus on content */
+    display: none;
   }
   
   .timeline::after {

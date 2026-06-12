@@ -1,23 +1,24 @@
 :root {
-  --bg-primary: #070a13;
-  --bg-secondary: #0d1224;
-  --bg-card: rgba(13, 18, 36, 0.75);
-  --bg-card-hover: rgba(20, 28, 54, 0.85);
+  --bg-primary: #fafafc;
+  --bg-secondary: #f1f3f7;
+  --bg-card: rgba(255, 255, 255, 0.75);
+  --bg-card-hover: rgba(255, 255, 255, 0.95);
   
-  --accent-cyan: #00f0ff;
-  --accent-cyan-glow: rgba(0, 240, 255, 0.3);
-  --accent-emerald: #10b981;
-  --accent-emerald-glow: rgba(16, 185, 129, 0.3);
-  --accent-purple: #8b5cf6;
-  --accent-purple-glow: rgba(139, 92, 246, 0.3);
+  /* Use sophisticated purple/violet and rose/coral for clean, elegant accents */
+  --accent-cyan: #7c3aed; /* Royal Violet */
+  --accent-cyan-glow: rgba(124, 58, 237, 0.15);
+  --accent-emerald: #db2777; /* Deep Rose/Pink */
+  --accent-emerald-glow: rgba(219, 39, 119, 0.15);
+  --accent-purple: #0ea5e9; /* Light Ocean Blue for third accent */
+  --accent-purple-glow: rgba(14, 165, 233, 0.15);
   
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --text-muted: #64748b;
+  --text-primary: #0f172a; /* Deep Slate (dark charcoal) */
+  --text-secondary: #475569; /* Medium Slate */
+  --text-muted: #94a3b8; /* Light Slate */
   
-  --border-color: rgba(255, 255, 255, 0.08);
-  --border-cyan: rgba(0, 240, 255, 0.2);
-  --border-emerald: rgba(16, 185, 129, 0.2);
+  --border-color: rgba(15, 23, 42, 0.06);
+  --border-cyan: rgba(124, 58, 237, 0.15);
+  --border-emerald: rgba(219, 39, 119, 0.15);
   
   --font-sans: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
   --font-mono: var(--font-geist-mono), monospace;
@@ -40,9 +41,10 @@ body {
   min-height: 100%;
   color: var(--text-primary);
   background: var(--bg-primary);
+  /* Light designer grid background */
   background-image: 
-    linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+    linear-gradient(to right, rgba(15, 23, 42, 0.012) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.012) 1px, transparent 1px);
   background-size: var(--grid-size) var(--grid-size);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
@@ -51,7 +53,7 @@ body {
   position: relative;
 }
 
-/* Edgy background mesh effect */
+/* Elegant light glowing mesh background */
 body::before {
   content: "";
   position: absolute;
@@ -60,9 +62,9 @@ body::before {
   right: 0;
   bottom: 0;
   background: 
-    radial-gradient(circle at 10% 20%, rgba(0, 240, 255, 0.05) 0%, transparent 40%),
-    radial-gradient(circle at 80% 50%, rgba(139, 92, 246, 0.04) 0%, transparent 45%),
-    radial-gradient(circle at 50% 80%, rgba(16, 185, 129, 0.04) 0%, transparent 40%);
+    radial-gradient(circle at 10% 20%, rgba(219, 39, 119, 0.04) 0%, transparent 40%),
+    radial-gradient(circle at 80% 50%, rgba(124, 58, 237, 0.03) 0%, transparent 45%),
+    radial-gradient(circle at 50% 80%, rgba(14, 165, 233, 0.03) 0%, transparent 40%);
   pointer-events: none;
   z-index: -1;
 }
@@ -83,7 +85,7 @@ a {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(15, 23, 42, 0.1);
   border-radius: 4px;
 }
 
@@ -92,31 +94,31 @@ a {
   box-shadow: 0 0 10px var(--accent-cyan-glow);
 }
 
-/* Glassmorphism class */
+/* Glassmorphism class (Light Mode version) */
 .glass {
   background: var(--bg-card);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border-color);
   border-radius: 12px;
-  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  box-shadow: 0 8px 32px 0 rgba(15, 23, 42, 0.04);
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .glass:hover {
   border-color: var(--accent-cyan);
-  box-shadow: 0 0 20px var(--accent-cyan-glow), 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+  box-shadow: 0 0 20px var(--accent-cyan-glow), 0 8px 32px 0 rgba(15, 23, 42, 0.08);
 }
 
 /* Utility Animations */
 @keyframes pulseGlow {
   0%, 100% {
-    opacity: 0.3;
+    opacity: 0.4;
     filter: drop-shadow(0 0 2px var(--accent-cyan));
   }
   50% {
     opacity: 0.8;
-    filter: drop-shadow(0 0 8px var(--accent-cyan));
+    filter: drop-shadow(0 0 6px var(--accent-cyan));
   }
 }
 
