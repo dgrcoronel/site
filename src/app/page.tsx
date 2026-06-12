@@ -258,9 +258,10 @@ export default function Home() {
             <a href="#about" className={styles.navLink}>[01] ABOUT</a>
             <a href="#modernizer" className={styles.navLink}>[02] MODERNIZATION</a>
             <a href="#journey" className={styles.navLink}>[03] JOURNEY</a>
-            <a href="#skills" className={styles.navLink}>[04] SKILLS</a>
-            <a href="#portfolio" className={styles.navLink}>[05] PROJECTS</a>
-            <a href="#contact" className={styles.navLink}>[06] CONTACT</a>
+            <a href="#education" className={styles.navLink}>[04] EDUCATION</a>
+            <a href="#skills" className={styles.navLink}>[05] SKILLS</a>
+            <a href="#portfolio" className={styles.navLink}>[06] PROJECTS</a>
+            <a href="#contact" className={styles.navLink}>[07] CONTACT</a>
           </nav>
           <button 
             className={styles.ctaButton}
@@ -525,75 +526,157 @@ export default function Home() {
               </div>
             ))}
 
-            {/* Academic milestones */}
-            <div className={styles.timelineItem}>
-              <div className={styles.timelineIcon} style={{ background: "var(--accent-purple)", borderColor: "var(--accent-purple)" }}></div>
-              <div className={`${styles.timelineContent} glass`}>
-                <div className={styles.timelineHeaderRow}>
+          </div>
+        </div>
+      </section>
+
+      {/* Education & Credentials Section */}
+      <section className={styles.section} id="education">
+        <div className={styles.container}>
+          <div className={styles.sectionHeader}>
+            <span className={styles.sectionSubtitle}>04 // QUALIFICATIONS</span>
+            <h3 className={styles.sectionTitle}>Education & Credentials</h3>
+            <p className={styles.sectionDesc}>
+              Academic degrees, postgraduate specializations, and professional credentials.
+            </p>
+          </div>
+
+          <div className={styles.educationGrid}>
+            {/* Left Column: Academic Degrees */}
+            <div className={styles.educationDegrees}>
+              <h4 className={styles.subSectionTitle}>Academic Education</h4>
+              
+              <div className={`${styles.educationCard} glass`}>
+                <div className={styles.educationCardHeader}>
+                  <BookOpen size={16} className={styles.eduIcon} />
                   <div>
-                    <h4 className={styles.timelineRole}>Postgraduate DevOps Engineering & Java Architecture</h4>
-                    <div className={styles.timelineCompany}>Faculdade VINCIT & UNICIV</div>
+                    <h5 className={styles.eduDegree}>Postgraduate Degree, DevOps Engineering and Planning</h5>
+                    <div className={styles.eduInstitution}>Faculdade VINCIT</div>
                   </div>
-                  <div>
-                    <span className={styles.timelinePeriod}>2021 - 2022</span>
-                  </div>
+                  <span className={styles.eduPeriod}>2021 - 2022</span>
                 </div>
-                <div className={styles.timelineLocation}>
-                  <BookOpen size={14} />
-                  Postgraduate Degrees
-                </div>
-                <p className={styles.timelineDesc}>
-                  Deepened cloud architecture knowledge to drive systemic banking migrations. Specialization covered Kubernetes orchestrations, CI/CD orchestration pipelines, Java thread dump analysis, and complex design patterns.
+                <p className={styles.eduDesc}>
+                  Advanced cloud operations and DevOps engineering, covering container orchestration (Kubernetes), standardized deployment automation (CI/CD), logging infrastructure, and high-availability architecture sizing.
                 </p>
-                <div className={styles.timelineTags}>
-                  <span className={styles.timelineTag} style={{ color: "var(--accent-purple)" }}>DevOps Engineering</span>
-                  <span className={styles.timelineTag} style={{ color: "var(--accent-purple)" }}>Java OOD</span>
-                  <span className={styles.timelineTag} style={{ color: "var(--accent-purple)" }}>CI/CD Pipelines</span>
+              </div>
+
+              <div className={`${styles.educationCard} glass`}>
+                <div className={styles.educationCardHeader}>
+                  <BookOpen size={16} className={styles.eduIcon} />
+                  <div>
+                    <h5 className={styles.eduDegree}>Postgraduate Degree, Object Oriented Development in Java</h5>
+                    <div className={styles.eduInstitution}>Centro de Inovação VincIT - UNICIV</div>
+                  </div>
+                  <span className={styles.eduPeriod}>2021</span>
                 </div>
+                <p className={styles.eduDesc}>
+                  Deep dive into design patterns, object-oriented concepts, JVM structures, thread execution profiles, and memory footprint profiling for scalable systems.
+                </p>
+              </div>
+
+              <div className={`${styles.educationCard} glass`}>
+                <div className={styles.educationCardHeader}>
+                  <BookOpen size={16} className={styles.eduIcon} />
+                  <div>
+                    <h5 className={styles.eduDegree}>Bachelor&apos;s Degree, Information Technology</h5>
+                    <div className={styles.eduInstitution}>Centro Universitário do Leste de Minas Gerais</div>
+                  </div>
+                  <span className={styles.eduPeriod}>2003 - 2006</span>
+                </div>
+                <p className={styles.eduDesc}>
+                  Core academic curriculum in software analysis, relational database systems, network topologies, algorithms, and modular design.
+                </p>
+              </div>
+
+              <div className={`${styles.educationCard} glass`}>
+                <div className={styles.educationCardHeader}>
+                  <BookOpen size={16} className={styles.eduIcon} />
+                  <div>
+                    <h5 className={styles.eduDegree}>Bachelor&apos;s Degree, Theology</h5>
+                    <div className={styles.eduInstitution}>Faculdade de Teologia de Ipatinga</div>
+                  </div>
+                  <span className={styles.eduPeriod}>1999 - 2002</span>
+                </div>
+                <p className={styles.eduDesc}>
+                  Structured academic studies in historical records analysis, language translation systems, and logical parsing methods, developing deep text-based troubleshooting skills.
+                </p>
+              </div>
+
+              <div className={`${styles.educationCard} glass`}>
+                <div className={styles.educationCardHeader}>
+                  <BookOpen size={16} className={styles.eduIcon} />
+                  <div>
+                    <h5 className={styles.eduDegree}>Exchange Program Student</h5>
+                    <div className={styles.eduInstitution}>Adolfo Camarillo High School, California (USA)</div>
+                  </div>
+                  <span className={styles.eduPeriod}>1998</span>
+                </div>
+                <p className={styles.eduDesc}>
+                  Academic student exchange program developing full professional English fluency, cross-cultural team management skills, and early adaptability.
+                </p>
               </div>
             </div>
 
-            <div className={styles.timelineItem}>
-              <div className={styles.timelineIcon} style={{ background: "var(--accent-purple)", borderColor: "var(--accent-purple)" }}></div>
-              <div className={`${styles.timelineContent} glass`}>
-                <div className={styles.timelineHeaderRow}>
-                  <div>
-                    <h4 className={styles.timelineRole}>Bachelor in Information Technology</h4>
-                    <div className={styles.timelineCompany}>Centro Universitário do Leste de Minas Gerais</div>
-                  </div>
-                  <div>
-                    <span className={styles.timelinePeriod}>2003 - 2006</span>
-                  </div>
-                </div>
-                <div className={styles.timelineLocation}>
-                  <BookOpen size={14} />
-                  Undergraduate Degree
-                </div>
-                <p className={styles.timelineDesc}>
-                  Structured academic studies in Database Systems, Algorithms & Complexity analysis, Network Architectures, and Software Project Planning.
-                </p>
+            {/* Right Column: Certifications & Languages */}
+            <div className={styles.educationCredentials}>
+              <h4 className={styles.subSectionTitle}>Credentials & Spoken Languages</h4>
+              
+              <div className={`${styles.credentialsBox} glass`}>
+                <h5 className={styles.credentialsBoxTitle}>
+                  <Award size={18} className={styles.boxIcon} />
+                  Professional Certifications
+                </h5>
+                <ul className={styles.credentialsList}>
+                  <li>
+                    <span className={styles.certCheck}>✔</span>
+                    <div>
+                      <div className={styles.certName}>Linguaskill English Certification</div>
+                      <div className={styles.certIssuer}>Cambridge Assessment English</div>
+                    </div>
+                  </li>
+                  <li>
+                    <span className={styles.certCheck}>✔</span>
+                    <div>
+                      <div className={styles.certName}>Machine Learning com Python</div>
+                      <div className={styles.certIssuer}>Data Science Academy / Alura</div>
+                    </div>
+                  </li>
+                  <li>
+                    <span className={styles.certCheck}>✔</span>
+                    <div>
+                      <div className={styles.certName}>Scrum Foundation Professional Certificate (SFPC)</div>
+                      <div className={styles.certIssuer}>CertiProf</div>
+                    </div>
+                  </li>
+                  <li>
+                    <span className={styles.certCheck}>✔</span>
+                    <div>
+                      <div className={styles.certName}>Introdução à Ciência de Dados 2.0</div>
+                      <div className={styles.certIssuer}>Data Science Academy</div>
+                    </div>
+                  </li>
+                </ul>
               </div>
-            </div>
 
-            <div className={styles.timelineItem}>
-              <div className={styles.timelineIcon} style={{ background: "var(--accent-purple)", borderColor: "var(--accent-purple)" }}></div>
-              <div className={`${styles.timelineContent} glass`}>
-                <div className={styles.timelineHeaderRow}>
-                  <div>
-                    <h4 className={styles.timelineRole}>Bachelor in Theology</h4>
-                    <div className={styles.timelineCompany}>Faculdade de Teologia de Ipatinga</div>
-                  </div>
-                  <div>
-                    <span className={styles.timelinePeriod}>1999 - 2002</span>
-                  </div>
-                </div>
-                <div className={styles.timelineLocation}>
-                  <BookOpen size={14} />
-                  Undergraduate Degree
-                </div>
-                <p className={styles.timelineDesc}>
-                  Broadening critical reasoning, hermeneutical structures, history, and linguistic analyses, cultivating deep analytical capacities.
-                </p>
+              <div className={`${styles.credentialsBox} glass`} style={{ marginTop: "2rem" }}>
+                <h5 className={styles.credentialsBoxTitle}>
+                  <Languages size={18} className={styles.boxIcon} />
+                  Languages Fluency
+                </h5>
+                <ul className={styles.languagesList}>
+                  <li>
+                    <div className={styles.langName}>Português</div>
+                    <div className={styles.langLevel}>Native or Bilingual Proficiency</div>
+                  </li>
+                  <li>
+                    <div className={styles.langName}>English</div>
+                    <div className={styles.langLevel}>Full Professional Proficiency</div>
+                  </li>
+                  <li>
+                    <div className={styles.langName}>Espanhol</div>
+                    <div className={styles.langLevel}>Elementary Proficiency</div>
+                  </li>
+                </ul>
               </div>
             </div>
           </div>
@@ -604,7 +687,7 @@ export default function Home() {
       <section className={styles.section} id="skills">
         <div className={styles.container}>
           <div className={styles.sectionHeader}>
-            <span className={styles.sectionSubtitle}>04 // COMPETENCIES</span>
+            <span className={styles.sectionSubtitle}>05 // COMPETENCIES</span>
             <h3 className={styles.sectionTitle}>Skills Matrix</h3>
             <p className={styles.sectionDesc}>
               A comprehensive breakdown of technical proficiencies across cloud, databases, backend stacks, and agile structures.
@@ -673,7 +756,7 @@ export default function Home() {
       <section className={styles.section} id="portfolio">
         <div className={styles.container}>
           <div className={styles.sectionHeader}>
-            <span className={styles.sectionSubtitle}>05 // PLANS & PROTOTYPES</span>
+            <span className={styles.sectionSubtitle}>06 // PLANS & PROTOTYPES</span>
             <h3 className={styles.sectionTitle}>Featured Architecture Work</h3>
             <p className={styles.sectionDesc}>
               A showcase of architectural diagrams and blueprint designs designed for banking modernization scenarios.
@@ -705,7 +788,7 @@ export default function Home() {
         <div className={styles.container}>
           <div className={styles.contactGrid}>
             <div className={styles.contactInfo}>
-              <span className={styles.sectionSubtitle}>06 // ESTABLISH CONNECTION</span>
+              <span className={styles.sectionSubtitle}>07 // ESTABLISH CONNECTION</span>
               <h3 className={styles.sectionTitle}>Get In Touch</h3>
               <p>
                 Are you looking to modernize legacy COBOL monoliths, scale distributed Java/Quarkus systems, or design resilient cloud systems? Let&apos;s collaborate.
