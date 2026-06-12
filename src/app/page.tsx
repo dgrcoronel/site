@@ -262,6 +262,7 @@ export default function Home() {
             <a href="#skills" className={styles.navLink}>[05] SKILLS</a>
             <a href="#portfolio" className={styles.navLink}>[06] PROJECTS</a>
             <a href="#contact" className={styles.navLink}>[07] CONTACT</a>
+            <a href="/chat" className={styles.navLink}>[08] DIGITAL TWIN</a>
           </nav>
           <button 
             className={styles.ctaButton}
